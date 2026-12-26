@@ -1,0 +1,14 @@
+<!-- dsh:filesystem-index:v1 -->
+# AGENTS.md — Projects/usb-relay/
+
+> Generated tree map, depth 2/5. Local hand-written AGENTS.md/CLAUDE.md wins; this file is an index, not machine policy.
+
+## Purpose
+USB capture/decode for MediaTek preloader phone: bpftrace URB capture + Rust protocol decoder.
+
+## Start here
+- `AGENTS.md`
+- `README.md`
+
+## Subdirectories (1 indexed in tree)
+- `relay/` — Rust crate relay → [map](<relay/AGENTS.md>)
