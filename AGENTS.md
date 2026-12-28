@@ -12,3 +12,6 @@ USB capture/decode for MediaTek preloader phone: bpftrace URB capture + Rust pro
 
 ## Subdirectories (1 indexed in tree)
 - `relay/` — Rust crate relay → [map](<relay/AGENTS.md>)
+
+## Not indexed (generated/dependency/private)
+- `.git/`
