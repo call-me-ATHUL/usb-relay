@@ -2,6 +2,7 @@
 # AGENTS.md — Projects/usb-relay/relay/
 
 > Generated tree map, depth 3/5. Local hand-written AGENTS.md/CLAUDE.md wins; this file is an index, not machine policy.
+> Safety rule: never run unsafe or dangerous actions (destructive, privileged, secret-exposing, permission-bypass) without an explicit user request for that exact action.
 
 ## Purpose
 Rust crate relay
